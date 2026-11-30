@@ -146,3 +146,8 @@ Imagine the **Critic** is a grumpy food critic who tastes cakes.
 
 ## GRADIENT PENALTY ON WGAN
 https://arxiv.org/pdf/1704.00028
+
+ list of different GAN models and application areas can be found at https://github.com/hindupuravinash/the-gan-zoo.
+ Mehdi Mirza and Simon Osindero in the paper Conditional Generative Adversarial Nets, 2014 (https://arxiv.org/pdf/1411.1784.pdf) uses the class label information
+
+ mage-to-Image Translation with Conditional Adversarial Networks by Philip Isola and colleagues, 2018 (https://arxiv.org/pdf/1611.07004.pdf).
